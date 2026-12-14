@@ -27,10 +27,10 @@ The models use publicly available population, epidemiological, healthcare, and p
 
 Detailed country-specific source documentation is available below:
 
-* [United Kingdom sources](references/uk_sources.md)
-* [United States sources](references/usa_sources.md)
-* [Italy sources](references/italy_sources.md)
-
+* [United Kingdom sources](references/uk/uk_data_sources.md)
+* [United States sources](references/usa/usa_sources.md)
+* [Italy sources](references/italy/italy_sources.md)
+* [Uunited Kingdom model summary](reports/uk/tables/uk_model_summary.csv)
 The Europe model is planned as a future extension of the project.
 
 ---
